@@ -3834,7 +3834,6 @@
     },
     ff = function (a) {
       N++;
-      kf("L" + N);
       A = N >= ye.length ? ye[ye.length - 1] : ye[N];
       A.kc || (A.$ = Math.round(90 * A.$), A.Fb = A.$ + H[1] * (2 * A.Fa - 1), A.kc = !0);
       for (var b = 0; b < E.length; b++) E[b].lb = 0;
@@ -3874,7 +3873,7 @@
         for (c = 8; c <= 8 * pd; c += 8) C[b][c].La = 0, C[b - 8][c].path && (C[b][c].La += 1), C[b + 8][c].path && (C[b][c].La += 2), C[b][c - 8].path && (C[b][c].La += 4), C[b][c + 8].path && (C[b][c].La += 8);
       for (b = 0; b < se.length; b++) c = se[b], C[8 * c.y][8 * c.x].Pa = 2;
       hf(a);
-      256 == N && (kf("K"), Id = O = !0, Y(14))
+      256 == N && (Id = O = !0, Y(14))
     },
     Qe = function (a, b) {
       if (4 == a && 0 == A.$)
@@ -4176,7 +4175,7 @@
               case 3:
                 Sd = ed = !0;
                 Td = 0;
-                Cd--; - 1 == Cd ? (kf("G"), Y(8)) : hf(!1);
+                Cd--; - 1 == Cd ? Y(8) : hf(!1);
                 break;
               case 4:
                 Y(5);
@@ -4369,16 +4368,7 @@
     },
     zf = function (a) {
       document.getElementById("hplogo-b").style.width = Math.round(200 * a) + "px"
-    },
-    kf = function (a) {
-      a = "pacman,e:" + a;
-      var b;
-      (b = !!document.getElementById("fkbx")) || (b = wc.i.get("ntp"), b = "1" == b || "2" == b);
-      b && (a += "&ntp=1"); - 1 == a.search("&ei=") && (a += "&ei=", Ec || (window.google && window.google.kEI && window.google.kEI.length ? Ec = window.google.kEI : document.querySelector("body#iframedoodle") &&
-        vc(wc.i, "ei") && (Ec = wc.i.get("ei"))), (b = Ec) && (a += b));
-      window.google && window.google.log ? window.google.log("doodle", a) : dc(a)
     };
-  kf("I");
   xd = le = !1;
   ke = document.getElementById("hplogo");
   ke.title = "";
